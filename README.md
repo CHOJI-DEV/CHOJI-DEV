@@ -13,7 +13,7 @@
 
 ## 🔥 About Me
 - 💻 Passionate **Full Stack Developer**
-- 🐍 Expert in **Python**
+- 🐍 DEV in **Python**
 - ⚡ Strong experience with **JavaScript** & **TypeScript**
 - 🌐 Backend lover using **Node.js**
 - 🎨 Frontend skills: **HTML5 • CSS3**
